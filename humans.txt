@@ -1,0 +1,8 @@
+KUCCPS Course Checker
+Developer: University Student (Kenya)
+Purpose: Free academic guidance tool for KCSE candidates
+Data Source: Official KUCCPS PDF documents
+No user data collected
+No payments accepted
+Website: https://kuccpschecker.free.nf/
+Year: 2026

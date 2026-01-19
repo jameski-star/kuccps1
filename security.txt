@@ -1,0 +1,6 @@
+Contact: mailto:admin@kuccpschecker.free.nf
+Expires: 2026-12-31
+Acknowledgments: https://kuccpschecker.free.nf/about.html
+Policy: https://kuccpschecker.free.nf/about.html
+Preferred-Languages: en
+Canonical: https://kuccpschecker.free.nf/.well-known/security.txt

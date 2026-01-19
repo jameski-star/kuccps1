@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+Disallow: /admin/
+
+# Sitemap
+Sitemap: https://kuccpschecker.free.nf/sitemap.xml
+
+# Crawl delay for free hosting
+Crawl-delay: 5
+
+# Google Specific
+User-agent: Googlebot
+Allow: /
+Disallow: /private/
+Crawl-delay: 2
+
+# Bing Specific
+User-agent: Bingbot
+Allow: /
+Disallow: /private/
+Crawl-delay: 3
